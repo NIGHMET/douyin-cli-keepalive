@@ -1,0 +1,28 @@
+# Secrets and local credentials
+.env
+.env.*
+*.reg
+*.b64
+cred*.json
+keychain*.json
+token*.json
+auth/
+authdir/
+.auth/
+backup/
+
+# Runtime state and logs
+logs/
+state/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

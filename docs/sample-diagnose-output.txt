@@ -1,0 +1,7 @@
+Example output / 示例输出
+
+=== CLI login status ===
+logged_in       : True
+credential      : valid
+expires_at_utc  : 2031-06-01T12:00:00Z
+reauthorize     : False

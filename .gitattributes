@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve the bytes and UTF-8 BOM of PowerShell sources.
+*.ps1 -text !eol
+*.psm1 -text !eol
